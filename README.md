@@ -361,12 +361,12 @@ HTTP/1.1 is a protocol which supports many features and many variants more, maki
 
 <details>
 	<summary>
-		<h3>HTTP Router</h2>
+		<h3>HTTP Router</h3>
 	</summary>
 
-As we've seen in the previous section and in [THEORY.md](./THEORY.md), an HTTP request states what a client wants to do (the `METHOD`) to which resource (the `PATH`). Once it is parsed, the server needs to answer some question before it can respond: does the resource exist? Can the requested action be performed on it? If so, which function performs it?
+As we've seen in the previous section and in [THEORY.md](./THEORY.md), an HTTP request states what a client wants to do (the `METHOD`) to which resource (the `PATH`). Once a request is parsed, the server needs to answer some questions before it can respond: does the resource exist? Can the requested action be performed on it? If so, which function performs it?
 
-A router's main job is to map a `METHOD`/ `PATH` pair to a handler, i.e., a function which uses the request's information to act on a resource and produce a response. The `HTTPRouter` class is a collection of resources and the actions which can be performed on each of them. At its core, `routes` is a nested dictionary which stores all this information: `path` is the first-level key, pointing at a dictionary where each `HTTPRequestMethod` points to a handler. Grouping by path mimics how HTTP works, i.e., resources can accept several methods, each with its own handler.
+A router's main job is to map a `METHOD`/ `PATH` pair to a handler, i.e., a function which acts on a resource and produces a response. The `HTTPRouter` class is a collection of resources and the actions which can be performed on each of them. At its core, `routes` is a nested dictionary which stores all this information: `path` is the first-level key, pointing at a dictionary where each `HTTPRequestMethod` points to a handler. Grouping by `path` mimics how HTTP works, i.e., resources can accept several methods, each with its own handler.
 
 `include_route` registers a handler for a `path` - `method` pair; this combination must be unique, otherwise we get a `DuplicateRoute` exception. Note that routes are registered at startup, so a conflict would stop the server before it starts rather than overwriting the handler and letting the server answer a request using the wrong function later on.
 
