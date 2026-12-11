@@ -1,8 +1,7 @@
 from typing import Callable, Dict
 
-from request.http_request import HTTPRequest
+from api.schema import Response
 from request.schema import HTTPRequestMethod
-from response.http_response import HTTPResponse
 from router.exceptions import DuplicateRoute, HandlerNotFound, PathNotFound
 
 
@@ -19,7 +18,8 @@ class HTTPRouter:
 
         self.routes[path][method] = handler
 
-    def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[HTTPRequest], HTTPResponse]:
+    # TODO: pass the request to handlers -> Callable[[HTTPRequest], Response]
+    def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], Response]:
         route = self.routes.get(path)
         if not route:
             raise PathNotFound(path)

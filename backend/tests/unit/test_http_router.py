@@ -98,9 +98,9 @@ class TestResolveRoute:
         assert_in(TEST_PATH, router.routes)
         assert_in(request_method, router.routes[TEST_PATH])
 
-        invalid_url = "/non/existent"
-        with pytest.raises(PathNotFound, match=re.escape(f"URL {invalid_url!r} not found")):
-            router.resolve(path=invalid_url, method=request_method)
+        invalid_path = "/non/existent"
+        with pytest.raises(PathNotFound, match=re.escape(f"path {invalid_path!r} not found")):
+            router.resolve(path=invalid_path, method=request_method)
 
     @pytest.mark.asyncio
     async def test_should_fail_to_resolve_route_for_non_existent_method(self):
