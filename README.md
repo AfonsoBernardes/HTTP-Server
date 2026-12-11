@@ -364,9 +364,11 @@ HTTP/1.1 is a protocol which supports many features and many variants more, maki
 		<h3>HTTP Router</h2>
 	</summary>
 
-As we've seen in the previous section and in [THEORY.md](./THEORY.md), a HTTP request states what a client wants to do (`METHOD`) with/ to which resource (`PATH`). When a request is sent, once it is parsed, the server needs to figure out what it intends to do: can the intended action be performed on the stated resource, if so, how? Does the server even know the resource exists?
+As we've seen in the previous section and in [THEORY.md](./THEORY.md), an HTTP request states what a client wants to do (the `METHOD`) to which resource (the `PATH`). Once it is parsed, the server needs to answer some question before it can respond: does the resource exist? Can the requested action be performed on it? If so, which function performs it?
 
-A router's main job is to map a `METHOD`/ `PATH` pair to a handler, i.e., a function which uses the request's information to produce a response. The `HTTPRequest` class is simply a collection of resources and the actions which can be performed on them. At its core, `routes` stores all this information using `path` as the first-level key, which points to a dictionary where a `HTTPRequestMethod` points to a handler. This way, the same path can point to several different methods, but the `path` - `method` combination is unique; if we try to include a duplicate combination, we get `DuplicateRoute` (`409 Conflict`).
+A router's main job is to map a `METHOD`/ `PATH` pair to a handler, i.e., a function which uses the request's information to act on a resource and produce a response. The `HTTPRouter` class is a collection of resources and the actions which can be performed on each of them. At its core, `routes` is a nested dictionary which stores all this information: `path` is the first-level key, pointing at a dictionary where each `HTTPRequestMethod` points to a handler. Grouping by path mimics how HTTP works, i.e., resources can accept several methods, each with its own handler.
+
+`include_route` registers a handler for a `path` - `method` pair; this combination must be unique, otherwise we get a `DuplicateRoute` exception. Note that routes are registered at startup, so a conflict would stop the server before it starts rather than overwriting the handler and letting the server answer a request using the wrong function later on.
 
 ```python
 class HTTPRouter:
