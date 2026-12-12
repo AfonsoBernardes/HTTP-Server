@@ -400,7 +400,7 @@ def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], Response
   return handler
 ```
 
-Notice how `HTTPRouter` is independent of the server, i.e., it does not know about sockets, never parses bytes and never builds a response; its only job is to map `path` - `method` pairs to the correct handler. When the router raises an exception,the server uses the exception's status code to build the response. This separation of concerns means a router can be created and tested without a server, while the server only knows about the routers, oblivious to the endpoints they hold.
+Notice how `HTTPRouter` is independent of the server, i.e., it does not know about sockets, never parses bytes and never builds a response; its only job is to map `path` - `method` pairs to the correct handler. When the router raises an exception, the server uses the exception's status code to build the response. This separation of concerns means a router can be created and tested without a server, while the server only knows about the routers, not the endpoints they hold.
 
 Calling `router.include_route("/path", method, handler)` for every endpoint is repetitive and keeps the route's definition far from its logic. In FastAPI, an endpoint is defined by decorating a function, where the decorator states the `method` and `path`, while the function defines how to act on the resource. `HTTPRouter` follows the same principle where `_decorator` takes a `path` and a `method` and returns a wrapper which registers the function as the `handler`; the `_wrapper` returns the function unchanged, so it can be called and tested directly. The router defines one decorator per supported HTTP method (`get`, `post`, `delete`, etc.), as shown below.
 
@@ -416,25 +416,25 @@ def get(self, path: str) -> Callable:
   return self._decorator(path, HTTPRequestMethod.GET)
 ```
 
-Defining an endpoint looks just like it does in FastAPI. Below is the books' endpoint, the handler reads the books from a JSON file and returns them as a `EndpointResponse`, which the server later serialises as a `HTTPResponse`. Notice that this is the same as calling `router.include_route("", HTTPRequestMethod.GET, get_books)`. The `path` is empty because this router is registered under the prefix `/books`, and so the empty path is relative to that prefix; we'll discuss prefixes further ahead in the `HTTPServer` section.
+Defining an endpoint looks just like it does in FastAPI. Below is the books endpoint; the handler reads the books from a JSON file and returns them as an `EndpointResponse`, which the server later serialises as an `HTTPResponse`. Notice that this is the same as calling `router.include_route("", HTTPRequestMethod.GET, get_books)`. The `path` is empty because this router is registered under the prefix `/books`, and so the empty path is relative to that prefix; we'll discuss prefixes further ahead in the `HTTPServer` section.
 
-```
+```python
 DATABASE_PATH = Path("./src/database")
 
 router = HTTPRouter()
 
 
 @router.get("")
-def get_books() -> Response:
+def get_books() -> EndpointResponse:
   books_data = DATABASE_PATH / "books.json"
   with books_data.open("r", encoding="utf-8") as file:
     books = json.load(file)
-  return Response(content_type=ContentType.JSON, data=books)
+  return EdnpointResponse(content_type=ContentType.JSON, data=books)
 ```
 
-Notice that the handler does not return an `HTTPResponse`, but rather a `EndpointResponse`, a class which holds the response's content (`data`), its type (`content_type`) and status code (`status_code`), with no headers or socket information. The status code defaults to `200 OK`, so an endpoint only sets it when the response requires something else, such as `201 Created`.
+Notice that the handler does not return an `HTTPResponse`, but rather an `EndpointResponse`, a class which holds the response's content (`data`), its type (`content_type`) and status code (`status_code`), with no headers or socket information. The status code defaults to `200 OK`, so an endpoint only sets it when the response requires something else, such as `201 Created`.
 
-```
+```python
 class ContentType(Enum):
   PLAIN = "text/plain"
   HTML = "text/html"
@@ -476,7 +476,7 @@ As we've seen before, `TCPServer` implements everything related to the transport
 
 Before we get into how the server handles a request, we need to look at how it register and resolves routes. Below, we can see the server contemplates two distinct ways of registering routers:
 
-- `prefixed_routers` links a prefix string to a `HTTPRouter` object, grouping all routes for a given resource in a single router. Furthermore, the dictionary keyed by prefix is able to check for duplicates in O(1) time.
+- `prefixed_routers` links a prefix string to an `HTTPRouter` object, grouping all routes for a given resource in a single router. Furthermore, the dictionary keyed by prefix is able to check for duplicates in O(1) time.
 - `free_routers` are registered with no prefix, so `HTTPRouter` owns the full path of it's routes.
 
 `sorted_prefixes` is a list (computed from `prefixed_routers`) which orders the prefixes from longest to shortest. The why of this structure's existence will become clear once we see how routes are resolved, for the time being, let's just note that routers are registered by the developer at startup and before the server accepts connections, so this list is computed once per registration rather than on every request, with minimum impact on performance.
