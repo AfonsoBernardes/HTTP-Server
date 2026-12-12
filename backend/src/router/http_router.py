@@ -18,7 +18,7 @@ class HTTPRouter:
 
         self.routes[path][method] = handler
 
-    # TODO: pass the request to handlers -> Callable[[HTTPRequest], Response]
+    # TODO: pass the request to handlers -> Callable[[HTTPRequest], EndpointResponse]
     def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], EndpointResponse]:
         route = self.routes.get(path)
         if not route:
