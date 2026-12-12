@@ -459,6 +459,12 @@ class EndpointResponse:
     self.status_code = status_code
 ```
 
+An endpoint only describes what to send back, i.e., once the handler returns, the server builds the `HTTPResponse` from the endpoint's `EndpointResponse`; this way, the router and its endpoints never deal with the HTTP message itself.
+
+The router is a deliberately small class, keeping the focus on how a request is dispatched rather than on building a feature-complete framework.
+
+In the next section, we'll see how an handler's response turns into a well formed HTTP response.
+
 </details>
 
 <details>
