@@ -385,7 +385,7 @@ class HTTPRouter:
     self.routes[path][method] = handler
 ```
 
-Once the server parses a request and extracts its `path` and `method`, the router searches in the `routes` dictionary for the handler function: if there is no `path` key, it responding with `PathNotFound` (`404 Not Found`), or if the `path` does not support a given `method`, it responds with `HandlerNotFound` (`405 Method Not Allowed`). TODO: Check exception name - different from status message. 
+Once the server has parsed a request, it asks the router for the handler corresponding to the request's `path` and `method`. `resolve` performs two O(1) dictionary lookups to find the handler function. If there is no route for the `path`, the resource is unknown to the server and the `router` raises `PathNotFound` (`404 Not Found`); if the resource exists but the `method` is not supported, it raises `HandlerNotFound` (`405 Method Not Allowed`) [RFC 9110 §15.5.5, §15.5.6].
 
 ```python
 def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], Response]:
