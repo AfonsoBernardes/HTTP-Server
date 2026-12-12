@@ -395,7 +395,7 @@ def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], Response
 
   handler = route.get(method)
   if not handler:
-    raise HandlerNotFound(path, method)
+    raise MethodNotAllowed(path, method)
 
   return handler
 ```
