@@ -416,7 +416,7 @@ def get(self, path: str) -> Callable:
   return self._decorator(path, HTTPRequestMethod.GET)
 ```
 
-Defining an endpoint looks just like it does in FastAPI. Below is the books' endpoint, the handler reads the books from a JSON file and returns them as a `Response`, which the server later serialises as a `HTTPResponse`. Notice that this is the same as calling `router.include_route("", HTTPRequestMethod.GET, get_books)`. The `path` is empty because this router is registered under the prefix `/books`, and so the empty path is relative to that prefix; we'll discuss prefixes further ahead in the `HTTPServer` section.
+Defining an endpoint looks just like it does in FastAPI. Below is the books' endpoint, the handler reads the books from a JSON file and returns them as a `EndpointResponse`, which the server later serialises as a `HTTPResponse`. Notice that this is the same as calling `router.include_route("", HTTPRequestMethod.GET, get_books)`. The `path` is empty because this router is registered under the prefix `/books`, and so the empty path is relative to that prefix; we'll discuss prefixes further ahead in the `HTTPServer` section.
 
 ```
 DATABASE_PATH = Path("./src/database")

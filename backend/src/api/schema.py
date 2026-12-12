@@ -1,6 +1,8 @@
 from enum import Enum
 from typing import Any
 
+from response.schema import HTTPResponseStatusCode
+
 
 class ContentType(Enum):
     # Text
@@ -44,10 +46,17 @@ class ContentType(Enum):
     # TTF = "font/ttf"
 
 
-class Response:
+class EndpointResponse:
     content_type: ContentType
     data: Any
+    status_code: HTTPResponseStatusCode
 
-    def __init__(self, content_type: ContentType, data: Any) -> None:
+    def __init__(
+        self,
+        content_type: ContentType,
+        data: Any,
+        status_code: HTTPResponseStatusCode = HTTPResponseStatusCode.HTTP_200,
+    ) -> None:
         self.content_type = content_type
         self.data = data
+        self.status_code = status_code
