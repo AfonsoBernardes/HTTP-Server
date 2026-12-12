@@ -1,7 +1,7 @@
 import logging
 import time
 
-from api import users
+from api import books
 from server.http_server import HTTPServer
 
 
@@ -16,7 +16,7 @@ def run_server():
 
     server = HTTPServer()
 
-    server.include_router(prefix="/users", router=users.router)
+    server.include_router(prefix="/books", router=books.router)
     server.run_server()
 
 

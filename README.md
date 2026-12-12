@@ -416,7 +416,48 @@ def get(self, path: str) -> Callable:
   return self._decorator(path, HTTPRequestMethod.GET)
 ```
 
-TODO: give example on how to create endpoint
+Defining an endpoint looks just like it does in FastAPI. Below is the books' endpoint, the handler reads the books from a JSON file and returns them as a `EndpointResponse`, which the server later serialises as a `HTTPResponse`. Notice that this is the same as calling `router.include_route("", HTTPRequestMethod.GET, get_books)`. The `path` is empty because this router is registered under the prefix `/books`, and so the empty path is relative to that prefix; we'll discuss prefixes further ahead in the `HTTPServer` section.
+
+```
+DATABASE_PATH = Path("./src/database")
+
+router = HTTPRouter()
+
+
+@router.get("")
+def get_books() -> Response:
+  books_data = DATABASE_PATH / "books.json"
+  with books_data.open("r", encoding="utf-8") as file:
+    books = json.load(file)
+  return Response(content_type=ContentType.JSON, data=books)
+```
+
+Notice that the handler does not return an `HTTPResponse`, but rather a `EndpointResponse`, a class which holds the response's content (`data`), its type (`content_type`) and status code (`status_code`), with no headers or socket information. The status code defaults to `200 OK`, so an endpoint only sets it when the response requires something else, such as `201 Created`.
+
+```
+class ContentType(Enum):
+  PLAIN = "text/plain"
+  HTML = "text/html"
+  CSS = "text/css"
+  JAVASCRIPT = "text/javascript"
+  CSV = "text/csv"
+  JSON = "application/json"
+
+class EndpointResponse:
+  content_type: ContentType
+  data: Any
+  status_code: HTTPResponseStatusCode
+
+  def __init__(
+    self,
+    content_type: ContentType,
+    data: Any,
+    status_code: HTTPResponseStatusCode = HTTPResponseStatusCode.HTTP_200,
+  ) -> None:
+    self.content_type = content_type
+    self.data = data
+    self.status_code = status_code
+```
 
 </details>
 
