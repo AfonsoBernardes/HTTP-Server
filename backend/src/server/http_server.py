@@ -61,7 +61,7 @@ class HTTPServer(TCPServer):
         return None
 
     def handle_request(self, client_connection: socket, limits: ServerLimits = DEFAULT_LIMITS) -> HTTPResponse:
-        response = HTTPResponse(client_connection=client_connection)
+        http_response = HTTPResponse(client_connection=client_connection)
         try:
             # data might arrive in chunks loop makes sure all headers are present in the request
             raw_data = b""
@@ -89,7 +89,7 @@ class HTTPServer(TCPServer):
 
             method, url, protocol, headers = parse_headers(request_headers=headers)
             http_request = HTTPRequest(method, url, protocol, headers)
-            response.set_protocol(protocol)
+            http_response.set_protocol(protocol)
 
             request_body = http_request.parse_body(
                 client_connection=client_connection, body_buffer=body_buffer, limits=limits
@@ -98,19 +98,19 @@ class HTTPServer(TCPServer):
             request_handler = self.resolve_route(url=url, method=method)
 
             if request_handler:
-                response_body = request_handler()
-                response.set_status_code(status_code=HTTPResponseStatusCode.HTTP_200)
-                response.set_body(body=response_body.data, content_type=response_body.content_type)
+                endpoint_response = request_handler()
+                http_response.set_status_code(status_code=endpoint_response.status_code)
+                http_response.set_body(body=endpoint_response.data, content_type=endpoint_response.content_type)
             else:
-                response.set_status_code(HTTPResponseStatusCode.HTTP_404)
+                http_response.set_status_code(HTTPResponseStatusCode.HTTP_404)
 
         except HTTPServerException as http_exception:
             logger.error(http_exception.message)
-            response.set_status_code(http_exception.status_code)
-            response.set_body({"error": http_exception.message}, content_type=ContentType.JSON)
+            http_response.set_status_code(http_exception.status_code)
+            http_response.set_body({"error": http_exception.message}, content_type=ContentType.JSON)
 
         finally:
-            response.send_headers()
-            response.send_body()
+            http_response.send_headers()
+            http_response.send_body()
 
-        return response
+        return http_response
