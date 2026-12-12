@@ -10,7 +10,7 @@ class PathNotFound(HTTPServerException):
         super().__init__(f"path {path!r} not found")
 
 
-class HandlerNotFound(HTTPServerException):
+class MethodNotAllowed(HTTPServerException):
     status_code = HTTPResponseStatusCode.HTTP_405
 
     def __init__(self, path: str, method: HTTPRequestMethod):

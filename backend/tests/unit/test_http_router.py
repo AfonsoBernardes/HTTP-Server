@@ -4,7 +4,7 @@ import pytest
 from asserts import assert_equal, assert_in
 
 from request.schema import HTTPRequestMethod
-from router.exceptions import DuplicateRoute, PathNotFound, HandlerNotFound
+from router.exceptions import DuplicateRoute, PathNotFound, MethodNotAllowed
 from router.http_router import HTTPRouter
 
 
@@ -113,7 +113,7 @@ class TestResolveRoute:
         assert_in(existing_method, router.routes[TEST_PATH])
 
         request_method = HTTPRequestMethod.DELETE
-        with pytest.raises(HandlerNotFound, match=re.escape(f"no handler found for {request_method.value!r} {TEST_PATH!r}")):
+        with pytest.raises(MethodNotAllowed, match=re.escape(f"no handler found for {request_method.value!r} {TEST_PATH!r}")):
             router.resolve(path=TEST_PATH, method=request_method)
 
 
