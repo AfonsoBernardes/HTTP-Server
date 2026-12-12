@@ -2,7 +2,7 @@ from typing import Callable, Dict
 
 from api.schema import Response
 from request.schema import HTTPRequestMethod
-from router.exceptions import DuplicateRoute, HandlerNotFound, PathNotFound
+from router.exceptions import DuplicateRoute, MethodNotAllowed, PathNotFound
 
 
 class HTTPRouter:
@@ -26,7 +26,7 @@ class HTTPRouter:
 
         handler = route.get(method)
         if not handler:
-            raise HandlerNotFound(path, method)
+            raise MethodNotAllowed(path, method)
 
         return handler
 
