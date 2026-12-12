@@ -4,7 +4,7 @@ from pathlib import Path
 from api.schema import ContentType, EndpointResponse
 from router.http_router import HTTPRouter
 
-DATABASE_PATH = Path("./src/database")
+DATABASE_PATH = Path(__file__).parent.parent / "database"
 
 router = HTTPRouter()
 
