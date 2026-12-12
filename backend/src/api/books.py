@@ -10,7 +10,7 @@ router = HTTPRouter()
 
 
 @router.get("")
-def get_users() -> EndpointResponse:
+def get_books() -> EndpointResponse:
     books_data = DATABASE_PATH / "books.json"
     with books_data.open("r", encoding="utf-8") as file:
         books = json.load(file)
