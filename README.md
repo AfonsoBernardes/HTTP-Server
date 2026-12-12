@@ -400,7 +400,9 @@ def resolve(self, path: str, method: HTTPRequestMethod) -> Callable[[], Response
   return handler
 ```
 
-For a server to be able to produce a response for a request, it needs to know how to handle it. In FastAPI, we wrap a function with a decorator to define an endpoint: the decorator states the `method` and `path`, while the function defines how to act on the resource. Following this principle, `HTTPRouter` defines a decorator function which accepts a `path` and a `method`, wrapping the `handler` function (which defines the logic to interact with the resource) and registering them in `self.routes`. This class defines one decorator per HTTP method, with which the endpoints are defined; this is the same as calling `router.include_route("/path", method, handler)`.
+Notice how `HTTPRouter` is independent of the server, i.e., it does not know about sockets, never parses bytes and never builds a response; its only job is to map `path` - `method` pairs to the correct handler. When the router raises an exception,the server uses the exception's status code to build the response. This separation of concerns means a router can be created and tested without a server, while the server only knows about the routers, oblivious to the endpoints they hold.
+
+Calling `router.include_route("/path", method, handler)` for every endpoint is repetitive and keeps the route's definition far from its logic. In FastAPI, an endpoint is defined by decorating a function, where the decorator states the `method` and `path`, while the function defines how to act on the resource. `HTTPRouter` follows the same principle where `_decorator` takes a `path` and a `method` and returns a wrapper which registers the function as the `handler`; the `_wrapper` returns the function unchanged, so it can be called and tested directly. The router defines one decorator per supported HTTP method (`get`, `post`, `delete`, etc.), as shown below.
 
 ```python
 def _decorator(self, path: str, method: HTTPRequestMethod) -> Callable:
