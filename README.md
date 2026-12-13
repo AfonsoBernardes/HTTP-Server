@@ -64,9 +64,9 @@ The accept loop closes each *client* connection after it's handled, but the *lis
 
 The server is simple and has obvious limitations, but these are conscious decisions which allowed me to focus on HTTP and still uncover how it connects to the transport layer.
 
-  * Single connection: the loop is single-threaded, so the server can't call accept() again until the current connection is fully handled and closed, meaning other clients have to wait. This keeps the code simple without sacrificing robustness in the transport layer.
+  - Single connection: the loop is single-threaded, so the server can't call accept() again until the current connection is fully handled and closed, meaning other clients have to wait. This keeps the code simple without sacrificing robustness in the transport layer.
 
-  * No backlog: since I'm focusing on a single connection at a time, the system's pending-connection queue is kept minimal; if the "single connection" constraint is relaxed, backlog expansion or an async model would be worth considering.
+  - No backlog: since I'm focusing on a single connection at a time, the system's pending-connection queue is kept minimal; if the "single connection" constraint is relaxed, backlog expansion or an async model would be worth considering.
 
 With the TCP layer handling connections, we now need to turn raw bytes into a structured request, route the request to the right handler, and build the response to send back. We'll cover each component individually before bringing them together into the HTTP server itself.
 
@@ -349,13 +349,13 @@ Then, the server reads the exact bytes the chunk size declared, appends them to 
 
 HTTP/1.1 is a protocol which supports many features and many variants more, making their rigorous implementation and test a job for multiple, very skilled engineers. This parser focuses on the core fundamentals: safely reading, parsing and validating a request; when in doubt, the request is rejected. These limitations are conscious decisions, which include, but are not limited to, the bullet point below.
 
-  * A `Content-Length` list or repeated `Content-Length` lines are rejected even when the values are identical [RFC 9112 §6.3], and so are empty list elements such as `chunked,` [RFC 9110 §5.6.1.2] and whitespace before the semicolon in a chunk-size line [RFC 9112 §7.1.1]. A `POST`, `PUT` or `PATCH` without `Content-Length` or `Transfer-Encoding` gets a `411 Length Required`, where the RFC would treat the body as empty [RFC 9112 §6.3].
+  - A `Content-Length` list or repeated `Content-Length` lines are rejected even when the values are identical [RFC 9112 §6.3], and so are empty list elements such as `chunked,` [RFC 9110 §5.6.1.2] and whitespace before the semicolon in a chunk-size line [RFC 9112 §7.1.1]. A `POST`, `PUT` or `PATCH` without `Content-Length` or `Transfer-Encoding` gets a `411 Length Required`, where the RFC would treat the body as empty [RFC 9112 §6.3].
 
-  * HTTP/1.1 requires a `400 Bad Request` for a missing `Host` [RFC 9112 §3.2], but the server accepts it, while repeats are rejected.
+  - HTTP/1.1 requires a `400 Bad Request` for a missing `Host` [RFC 9112 §3.2], but the server accepts it, while repeats are rejected.
 
-  * Headers are split on commas even inside quotes, `Cookie` isn't split, and headers are parsed as decoded text, not as raw octets [RFC 9112 §2.2].
+  - Headers are split on commas even inside quotes, `Cookie` isn't split, and headers are parsed as decoded text, not as raw octets [RFC 9112 §2.2].
 
-  * No timeouts and no keep-alive connections make a silent client blocks the server, moreover each connection carries one request, so leftover bytes after the body are discarded.
+  - No timeouts and no keep-alive connections make a silent client blocks the server, moreover each connection carries one request, so leftover bytes after the body are discarded.
 
 </details>
 
