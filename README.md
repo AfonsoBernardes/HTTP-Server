@@ -66,7 +66,7 @@ The server is simple and has obvious limitations, but these are conscious decisi
 
   - Single connection: the loop is single-threaded, so the server can't call accept() again until the current connection is fully handled and closed, meaning other clients have to wait. This keeps the code simple without sacrificing robustness in the transport layer.
 
-  - No backlog: since I'm focusing on a single connection at a time, the system's pending-connection queue is kept minimal; if the "single connection" constraint is relaxed, backlog expansion or an async model would be worth considering.
+  - No backlog: since I'm focusing on a single connection at a time, the system's pending-connection queue is kept minimal.
 
 With the TCP layer handling connections, we now need to turn raw bytes into a structured request, route the request to the right handler, and build the response to send back. We'll cover each component individually before bringing them together into the HTTP server itself.
 
@@ -578,6 +578,7 @@ Some commands here for easy start.
 	<li>HTTPS is just HTTP sent over a TLS-encrypted connection, which does not concern this project's scope since it happens before the request is handled.</li>
 	<li>Transfer-Encoding: compress, deflate, gzip is rarely used; moreover, it adds complexity without HTTP insight.</li>
 	<li>A real database, since database management is out of scope for this project.</li>
+	<li>Concurrency (a thread per connection or an event loop), since handling one connection at a time keeps the focus on how a single request is parsed and answered.</li>
 </ul>
 
 ---
