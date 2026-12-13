@@ -459,6 +459,24 @@ class EndpointResponse:
     self.status_code = status_code
 ```
 
+An endpoint only describes what to send back, i.e., once the handler returns, the server builds the `HTTPResponse` from the endpoint's `EndpointResponse`; this way, the router and its endpoints never deal with the HTTP message itself.
+
+The router is a deliberately small class, keeping the focus on how a request is dispatched rather than on building a feature-complete framework.
+
+- Exact path matching means that `/books` and `/books/` are different paths, and there are no wildcards. Path parameters (`/books/{id}`) aren't supported yet either (see Future Work).
+
+- Paths are compared exactly as received, so a request target with a query (`/books?page=2`) turns a known path into a `404 Not Found` [RFC 9112 §3.2]. The query would have to be stripped before resolving the route.
+
+- General-purpose servers must support `GET` and `HEAD`, where a `HEAD` response is a `GET` response without content [RFC 9110 §9.1, §9.3.2], but a `GET` route doesn't answer `HEAD` automatically, and there is no `OPTIONS` handling [RFC 9110 §9.3.7].
+
+- `resolve` returns a `Callable[[], EndpointResponse]`, i.e., a function called with no arguments which returns an `EndpointResponse`, so a handler can't read the request's headers or body. This is enough for `GET /books`, but endpoints which accept content (`POST`, `PUT`, `PATCH`) will need the request passed in, turning the contract into `Callable[[HTTPRequest], EndpointResponse]`.
+
+- `EndpointResponse` carries the content, its type and the status code, but no headers, so an endpoint can't add one such as `Location` after a `201 Created` [RFC 9110 §10.2.2, §15.3.2]. Supporting it would mean adding an optional `headers` field to `EndpointResponse`.
+
+- A `405 Method Not Allowed` response must list the methods the resource does support in an `Allow` header [RFC 9110 §10.2.1, §15.5.6]. `MethodNotAllowed` only carries the path and the rejected method, so the server can't build that header yet; fixing it means having `resolve` pass the route's registered methods to the exception.
+
+In the next section, we'll see how a handler's response turns into a well-formed HTTP response.
+
 </details>
 
 <details>
