@@ -1,8 +1,1386 @@
 {
-  "1": {
-    "title": "Butcher's Crossing"
+  "9722521705": {
+    "Title": "Viagem ao Centro da Terra",
+    "Author": "Jules Verne",
+    "Publisher": "11/17",
+    "Number of Pages": 304,
+    "Original Publication Year": 1864,
+    "Language": "Portuguese"
   },
-  "2": {
-    "title": "Stoner"
+  "B0DMZG83JH": {
+    "Title": "20000 Léguas Submarinas (#1 e #2)",
+    "Author": "Jules Verne",
+    "Publisher": "Amigos do Livro",
+    "Number of Pages": 595,
+    "Original Publication Year": 1869,
+    "Language": "Portuguese"
+  },
+  "8447328791": {
+    "Title": "A Volta ao Mundo em Oitenta Dias",
+    "Author": "Jules Verne",
+    "Publisher": "RBA Coleccionables",
+    "Number of Pages": 256,
+    "Original Publication Year": 1872,
+    "Language": "Portuguese"
+  },
+  "B0DT121DPG": {
+    "Title": "4 Ismos em Foco: Comunismo, Fascismo, Capitalismo e Socialismo",
+    "Author": "William Ebenstein",
+    "Publisher": "Brasília Editora Porto",
+    "Number of Pages": 342,
+    "Original Publication Year": 1959,
+    "Language": "Portuguese"
+  },
+  "9722338358": {
+    "Title": "Harry Potter e os Talismãs da Morte (Harry Potter, #7)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 605,
+    "Original Publication Year": 2007,
+    "Language": "Portuguese"
+  },
+  "972233445X": {
+    "Title": "Harry Potter e o Príncipe Misterioso (Harry Potter, #6)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 509,
+    "Original Publication Year": 2005,
+    "Language": "Portuguese"
+  },
+  "9722331000": {
+    "Title": "Harry Potter e a Ordem da Fénix (Harry Potter, #5)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 750,
+    "Original Publication Year": 2003,
+    "Language": "Portuguese"
+  },
+  "9722326805": {
+    "Title": "Harry Potter e o Cálice de Fogo (Harry Potter, #4)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 591,
+    "Original Publication Year": 2000,
+    "Language": "Portuguese"
+  },
+  "9722326015": {
+    "Title": "Harry Potter e o Prisioneiro de Azkaban (Harry Potter, #3)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 341,
+    "Original Publication Year": 1999,
+    "Language": "Portuguese"
+  },
+  "9722325698": {
+    "Title": "Harry Potter e a Câmara dos Segredos (Harry Potter, #2)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 280,
+    "Original Publication Year": 1998,
+    "Language": "Portuguese"
+  },
+  "9722325337": {
+    "Title": "Harry Potter e a Pedra Filosofal (Harry Potter, #1)",
+    "Author": "J.K. Rowling",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 255,
+    "Original Publication Year": 1997,
+    "Language": "Portuguese"
+  },
+  "972102807X": {
+    "Title": "Hamlet",
+    "Author": "William Shakespeare",
+    "Publisher": "Publicações Europa-América",
+    "Number of Pages": 208,
+    "Original Publication Year": 1601,
+    "Language": "English"
+  },
+  "1783962437": {
+    "Title": "Prisoners of Geography",
+    "Author": "Tim  Marshall",
+    "Publisher": "Elliott & Thompson",
+    "Number of Pages": 319,
+    "Original Publication Year": 2015,
+    "Language": "English"
+  },
+  "0141036133": {
+    "Title": "Animal Farm",
+    "Author": "George Orwell",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 95,
+    "Original Publication Year": 1945,
+    "Language": "English"
+  },
+  "9726081890": {
+    "Title": "1984",
+    "Author": "George Orwell",
+    "Publisher": "Antígona",
+    "Number of Pages": 327,
+    "Original Publication Year": 1949,
+    "Language": "Portuguese"
+  },
+  "8420471836": {
+    "Title": "Cien años de soledad",
+    "Author": "Gabriel García Márquez",
+    "Publisher": "Alfaguara",
+    "Number of Pages": 747,
+    "Original Publication Year": 1967,
+    "Language": "Spanish"
+  },
+  "B0DM1CBZJ5": {
+    "Title": "Palestine",
+    "Author": "Joe Sacco",
+    "Publisher": "Fantagraphics Books",
+    "Number of Pages": 285,
+    "Original Publication Year": 1993,
+    "Language": "English"
+  },
+  "1590171985": {
+    "Title": "Butcher's Crossing",
+    "Author": "John  Williams",
+    "Publisher": "New York Review Books",
+    "Number of Pages": 274,
+    "Original Publication Year": 1960,
+    "Language": "English"
+  },
+  "0807014273": {
+    "Title": "Man's Search for Meaning",
+    "Author": "Viktor E. Frankl",
+    "Publisher": "Beacon Press",
+    "Number of Pages": 165,
+    "Original Publication Year": 1946,
+    "Language": "English"
+  },
+  "1590171993": {
+    "Title": "Stoner",
+    "Author": "John  Williams",
+    "Publisher": "New York Review Books",
+    "Number of Pages": 278,
+    "Original Publication Year": 1965,
+    "Language": "English"
+  },
+  "1451687060": {
+    "Title": "Beating the Street",
+    "Author": "Peter Lynch",
+    "Publisher": "Simon Schuster",
+    "Number of Pages": 336,
+    "Original Publication Year": 1992,
+    "Language": "English"
+  },
+  "1933517646": {
+    "Title": "Bluets",
+    "Author": "Maggie Nelson",
+    "Publisher": "Wave Books",
+    "Number of Pages": 112,
+    "Original Publication Year": 2009,
+    "Language": "English"
+  },
+  "8584390677": {
+    "Title": "O Alquimista",
+    "Author": "Paulo Coelho",
+    "Publisher": "Paralela",
+    "Number of Pages": 206,
+    "Original Publication Year": 1988,
+    "Language": "Portuguese"
+  },
+  "1250301696": {
+    "Title": "The Silent Patient",
+    "Author": "Alex Michaelides",
+    "Publisher": "Celadon Books",
+    "Number of Pages": 336,
+    "Original Publication Year": 2019,
+    "Language": "English"
+  },
+  "9780156033121": {
+    "Title": "The Reluctant Fundamentalist",
+    "Author": "Mohsin Hamid",
+    "Publisher": "Mariner Books; 1 edition",
+    "Number of Pages": 228,
+    "Original Publication Year": 2007,
+    "Language": "English"
+  },
+  "1398805033": {
+    "Title": "Allen Carr's Easy Way to Quit Smoking Without Willpower",
+    "Author": "Allen Carr",
+    "Publisher": "Arcturus",
+    "Number of Pages": 290,
+    "Original Publication Year": 1985,
+    "Language": "English"
+  },
+  "2363390679": {
+    "Title": "En attendant Bojangles (French Edition)",
+    "Author": "Olivier Bourdeaut",
+    "Publisher": "FINITUDE",
+    "Number of Pages": 159,
+    "Original Publication Year": 2016,
+    "Language": "French"
+  },
+  "B007JCZGOC": {
+    "Title": "Lost Horizon",
+    "Author": "James Hilton",
+    "Publisher": "Open Road Media",
+    "Number of Pages": 166,
+    "Original Publication Year": 1933,
+    "Language": "English"
+  },
+  "030745536X": {
+    "Title": "El juego del ángel",
+    "Author": "Carlos Ruiz Zafón",
+    "Publisher": "Vintage Espanol",
+    "Number of Pages": 672,
+    "Original Publication Year": 2008,
+    "Language": "Spanish"
+  },
+  "2910233928": {
+    "Title": "Éloge De La Sincérité",
+    "Author": "Montesquieu",
+    "Publisher": "Éditions Mille et une Nuits",
+    "Number of Pages": 31,
+    "Original Publication Year": 1995,
+    "Language": "French"
+  },
+  "2226479937": {
+    "Title": "Le Barman du Ritz",
+    "Author": "Philippe Collin",
+    "Publisher": "Albin Michel",
+    "Number of Pages": 416,
+    "Original Publication Year": 2024,
+    "Language": "French"
+  },
+  "B07DLC24R6": {
+    "Title": "Leurs enfants après eux",
+    "Author": "Nicolas Mathieu",
+    "Publisher": "Actes Sud",
+    "Number of Pages": 425,
+    "Original Publication Year": 2018,
+    "Language": "French"
+  },
+  "207289509X": {
+    "Title": "L'Anomalie",
+    "Author": "Hervé Le Tellier",
+    "Publisher": "Gallimard",
+    "Number of Pages": 327,
+    "Original Publication Year": 2020,
+    "Language": "French"
+  },
+  "2072985420": {
+    "Title": "Le Nageur",
+    "Author": "Pierre Assouline",
+    "Publisher": "Editions Gallimard",
+    "Number of Pages": 243,
+    "Original Publication Year": 2023,
+    "Language": "French"
+  },
+  "B0FSJQZBN4": {
+    "Title": "Ce que je sais de toi",
+    "Author": "Éric Chacour",
+    "Publisher": "Éditions Alto",
+    "Number of Pages": 296,
+    "Original Publication Year": 2023,
+    "Language": "French"
+  },
+  "2234099374": {
+    "Title": "Moi qui n'ai pas connu les hommes",
+    "Author": "Jacqueline Harpman",
+    "Publisher": "Stock",
+    "Number of Pages": 272,
+    "Original Publication Year": 1995,
+    "Language": "French"
+  },
+  "B00J6YBOFQ": {
+    "Title": "Zero to One: Notes on Startups, or How to Build the Future",
+    "Author": "Peter Thiel",
+    "Publisher": "Currency",
+    "Number of Pages": 223,
+    "Original Publication Year": 2014,
+    "Language": "English"
+  },
+  "8423349640": {
+    "Title": "Don Quijote de la Mancha: puesto en castellano actual íntegra y fielmente por Andrés Trapiello",
+    "Author": "Miguel de Cervantes Saavedra",
+    "Publisher": "Destino",
+    "Number of Pages": 1018,
+    "Original Publication Year": 1605,
+    "Language": "Spanish"
+  },
+  "841519286X": {
+    "Title": "Mar i cel: Inclou recurs digital",
+    "Author": "Àngel Guimerà",
+    "Publisher": "Educaula",
+    "Number of Pages": 216,
+    "Original Publication Year": 1973,
+    "Language": "Catalan"
+  },
+  "1890159360": {
+    "Title": "The New Topping Book",
+    "Author": "Dossie Easton",
+    "Publisher": "Greenery Press",
+    "Number of Pages": 221,
+    "Original Publication Year": 1996,
+    "Language": "English"
+  },
+  "9723717875": {
+    "Title": "Livro do Desassossego",
+    "Author": "Fernando Pessoa",
+    "Publisher": "Assírio & Alvim",
+    "Number of Pages": 461,
+    "Original Publication Year": 1982,
+    "Language": "Portuguese"
+  },
+  "989724395X": {
+    "Title": "A Grande história do mundo",
+    "Author": "François Reynaert",
+    "Publisher": "Clube do Autor",
+    "Number of Pages": 603,
+    "Original Publication Year": 2016,
+    "Language": "Portuguese"
+  },
+  "B0DSZZRXSX": {
+    "Title": "The Unbearable Lightness of Being",
+    "Author": "Milan Kundera",
+    "Publisher": "Faber & Faber",
+    "Number of Pages": 314,
+    "Original Publication Year": 1984,
+    "Language": "English"
+  },
+  "0241619785": {
+    "Title": "White Nights (Little Clothbound Classics)",
+    "Author": "Fyodor Dostoevsky",
+    "Publisher": "Penguin Classics",
+    "Number of Pages": 240,
+    "Original Publication Year": 1848,
+    "Language": "English"
+  },
+  "0241251761": {
+    "Title": "The Death of Ivan Ilyich",
+    "Author": "Leo Tolstoy",
+    "Publisher": "Penguin",
+    "Number of Pages": 114,
+    "Original Publication Year": 1886,
+    "Language": "English"
+  },
+  "9895523661": {
+    "Title": "A Morte de Ivan Ilitch",
+    "Author": "Leo Tolstoy",
+    "Publisher": "Quasi Edições",
+    "Number of Pages": 92,
+    "Original Publication Year": 1886,
+    "Language": "Portuguese"
+  },
+  "1853260045": {
+    "Title": "Great Expectations",
+    "Author": "Charles Dickens",
+    "Publisher": "Wordsworth",
+    "Number of Pages": 423,
+    "Original Publication Year": 1861,
+    "Language": "English"
+  },
+  "0241305160": {
+    "Title": "Chess",
+    "Author": "Stefan Zweig",
+    "Publisher": "Penguin Classic",
+    "Number of Pages": 83,
+    "Original Publication Year": 1942,
+    "Language": "English"
+  },
+  "1804294179": {
+    "Title": "A Philosophy of Shame: A Revolutionary Emotion",
+    "Author": "Frédéric Gros",
+    "Publisher": "Verso",
+    "Number of Pages": 176,
+    "Original Publication Year": 2025,
+    "Language": "English"
+  },
+  "2070394700": {
+    "Title": "Assassins",
+    "Author": "Philippe Djian",
+    "Publisher": "Gallimard",
+    "Number of Pages": 288,
+    "Original Publication Year": 1994,
+    "Language": "French"
+  },
+  "9789721014534": {
+    "Title": "Os Miseráveis I - Fantina",
+    "Author": "Victor Hugo",
+    "Publisher": "Publicações Europa-América",
+    "Number of Pages": 328,
+    "Original Publication Year": 1862,
+    "Language": "Portuguese"
+  },
+  "0141199555": {
+    "Title": "The Secret Agent",
+    "Author": "Joseph Conrad",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 278,
+    "Original Publication Year": 1907,
+    "Language": "English"
+  },
+  "0141199784": {
+    "Title": "Heart of Darkness",
+    "Author": "Joseph Conrad",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 122,
+    "Original Publication Year": 1899,
+    "Language": "English"
+  },
+  "8415689640": {
+    "Title": "Sobre la brevedad de la vida, el ocio y la felicidad",
+    "Author": "Seneca",
+    "Publisher": "Acantilado",
+    "Number of Pages": 128,
+    "Original Publication Year": 63,
+    "Language": "Spanish"
+  },
+  "1473217385": {
+    "Title": "Neuromancer (Sprawl, #1)",
+    "Author": "William Gibson",
+    "Publisher": "Gollancz",
+    "Number of Pages": 297,
+    "Original Publication Year": 1984,
+    "Language": "English"
+  },
+  "0099530279": {
+    "Title": "Thirst for Love",
+    "Author": "Yukio Mishima",
+    "Publisher": "Vintage Classic",
+    "Number of Pages": 200,
+    "Original Publication Year": 1950,
+    "Language": "English"
+  },
+  "8496834905": {
+    "Title": "Mendel el de los libros",
+    "Author": "Stefan Zweig",
+    "Publisher": "Acantilado",
+    "Number of Pages": 57,
+    "Original Publication Year": 1929,
+    "Language": "Spanish"
+  },
+  "8408163353": {
+    "Title": "La sombra del viento (El cementerio de los libros olvidados, #1)",
+    "Author": "Carlos Ruiz Zafón",
+    "Publisher": "Editorial Planeta",
+    "Number of Pages": 579,
+    "Original Publication Year": 2001,
+    "Language": "Spanish"
+  },
+  "0241950422": {
+    "Title": "The Catcher in the Rye",
+    "Author": "J.D. Salinger",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 230,
+    "Original Publication Year": 1951,
+    "Language": "English"
+  },
+  "0571064922": {
+    "Title": "The Spire",
+    "Author": "William Golding",
+    "Publisher": "Faber and Faber",
+    "Number of Pages": 223,
+    "Original Publication Year": 1964,
+    "Language": "English"
+  },
+  "B0DSZTKSJC": {
+    "Title": "The Idiot",
+    "Author": "Fyodor Dostoevsky",
+    "Publisher": "Wordsworth clasics",
+    "Number of Pages": 567,
+    "Original Publication Year": 1869,
+    "Language": "English"
+  },
+  "8496834999": {
+    "Title": "Viaje al pasado",
+    "Author": "Stefan Zweig",
+    "Publisher": "Acantilado",
+    "Number of Pages": 96,
+    "Original Publication Year": 1976,
+    "Language": "Spanish"
+  },
+  "8423355519": {
+    "Title": "Señora de rojo sobre fondo gris",
+    "Author": "Miguel Delibes",
+    "Publisher": "Austral",
+    "Number of Pages": 144,
+    "Original Publication Year": 1991,
+    "Language": "Spanish"
+  },
+  "9724116085": {
+    "Title": "Relato de um náufrago",
+    "Author": "Gabriel García Márquez",
+    "Publisher": "Asa",
+    "Number of Pages": 128,
+    "Original Publication Year": 1970,
+    "Language": "Spanish"
+  },
+  "0241308496": {
+    "Title": "Dark Tales",
+    "Author": "Shirley Jackson",
+    "Publisher": "Penguin Classics",
+    "Number of Pages": 195,
+    "Original Publication Year": 2016,
+    "Language": "English"
+  },
+  "843230106X": {
+    "Title": "Algunos problemas actuales del socialismo",
+    "Author": "Paul M. Sweezy",
+    "Publisher": "Siglo XXI de España Editores, S.A.",
+    "Number of Pages": 125,
+    "Original Publication Year": 1973,
+    "Language": "Spanish"
+  },
+  "1857988485": {
+    "Title": "Behold the Man",
+    "Author": "Michael Moorcock",
+    "Publisher": "Gollancz",
+    "Number of Pages": 124,
+    "Original Publication Year": 1969,
+    "Language": "English"
+  },
+  "0241458870": {
+    "Title": "The Plague",
+    "Author": "Albert Camus",
+    "Publisher": "PENGUIN",
+    "Number of Pages": 368,
+    "Original Publication Year": 1947,
+    "Language": "English"
+  },
+  "B0DM1JSC47": {
+    "Title": "L'existentialisme est un humanisme",
+    "Author": "Jean-Paul Sartre",
+    "Publisher": "folio essais",
+    "Number of Pages": 109,
+    "Original Publication Year": 1946,
+    "Language": "French"
+  },
+  "0141439513": {
+    "Title": "Pride and Prejudice",
+    "Author": "Jane Austen",
+    "Publisher": "Penguin Classics",
+    "Number of Pages": 400,
+    "Original Publication Year": 1813,
+    "Language": "English"
+  },
+  "8490663270": {
+    "Title": "Patria",
+    "Author": "Fernando Aramburu",
+    "Publisher": "Tusquets",
+    "Number of Pages": 889,
+    "Original Publication Year": 2016,
+    "Language": "Spanish"
+  },
+  "0345805267": {
+    "Title": "Dispara, yo ya estoy muerto",
+    "Author": "Julia Navarro",
+    "Publisher": "Vintage Espanol",
+    "Number of Pages": 912,
+    "Original Publication Year": 2013,
+    "Language": "Spanish"
+  },
+  "8416748969": {
+    "Title": "Miedo",
+    "Author": "Stefan Zweig",
+    "Publisher": "Acantilado",
+    "Number of Pages": 135,
+    "Original Publication Year": 1910,
+    "Language": "Spanish"
+  },
+  "B0DM4LXFD5": {
+    "Title": "El anarquismo en la historia de Portugal",
+    "Author": "Pier Francesco Zarcone",
+    "Publisher": "La Neurosis o Las Barricadas Ed.",
+    "Number of Pages": 113,
+    "Original Publication Year": 2019,
+    "Language": "Spanish"
+  },
+  "0141183055": {
+    "Title": "Homage to Catalonia",
+    "Author": "George Orwell",
+    "Publisher": "Penguin Classic",
+    "Number of Pages": 264,
+    "Original Publication Year": 1938,
+    "Language": "English"
+  },
+  "9897846816": {
+    "Title": "A Falência",
+    "Author": "Júlia Lopes de Almeida",
+    "Publisher": "Penguin Clássicos",
+    "Number of Pages": 222,
+    "Original Publication Year": 1901,
+    "Language": "Portuguese"
+  },
+  "1421565986": {
+    "Title": "Battle Royale",
+    "Author": "Koushun Takami",
+    "Publisher": "Haikasoru",
+    "Number of Pages": 656,
+    "Original Publication Year": 1999,
+    "Language": "English"
+  },
+  "9722523201": {
+    "Title": "A Queda Dum Anjo",
+    "Author": "Camilo Castelo Branco",
+    "Publisher": "11x17",
+    "Number of Pages": 238,
+    "Original Publication Year": 1866,
+    "Language": "Portuguese"
+  },
+  "1608464709": {
+    "Title": "On Palestine",
+    "Author": "Noam Chomsky",
+    "Publisher": "Haymarket Books",
+    "Number of Pages": 220,
+    "Original Publication Year": 2015,
+    "Language": "English"
+  },
+  "1783785675": {
+    "Title": "Earthlings",
+    "Author": "Sayaka Murata",
+    "Publisher": "Granta Books",
+    "Number of Pages": 247,
+    "Original Publication Year": 2018,
+    "Language": "English"
+  },
+  "038554121X": {
+    "Title": "The Starless Sea",
+    "Author": "Erin Morgenstern",
+    "Publisher": "Doubleday",
+    "Number of Pages": 498,
+    "Original Publication Year": 2019,
+    "Language": "English"
+  },
+  "9780385534635": {
+    "Title": "The Night Circus",
+    "Author": "Erin Morgenstern",
+    "Publisher": "Doubleday",
+    "Number of Pages": 506,
+    "Original Publication Year": 2011,
+    "Language": "English"
+  },
+  "B0DLT4RQSV": {
+    "Title": "No Longer Human",
+    "Author": "Osamu Dazai",
+    "Publisher": "New Directions Publishing",
+    "Number of Pages": 177,
+    "Original Publication Year": 1948,
+    "Language": "English"
+  },
+  "9897224599": {
+    "Title": "Autobiografia",
+    "Author": "José Luís Peixoto",
+    "Publisher": "Quetzal Editores",
+    "Number of Pages": 304,
+    "Original Publication Year": 2019,
+    "Language": "Portuguese"
+  },
+  "1857987632": {
+    "Title": "The City and the Stars",
+    "Author": "Arthur C. Clarke",
+    "Publisher": "Gollancz",
+    "Number of Pages": 256,
+    "Original Publication Year": 1956,
+    "Language": "English"
+  },
+  "852001416X": {
+    "Title": "A Tirania do Mérito: O que Aconteceu com o Bem Comum?",
+    "Author": "Michael J. Sandel",
+    "Publisher": "Civilização Brasileira",
+    "Number of Pages": 350,
+    "Original Publication Year": 2020,
+    "Language": "Portuguese"
+  },
+  "0141439602": {
+    "Title": "A Tale of Two Cities",
+    "Author": "Charles Dickens",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 489,
+    "Original Publication Year": 1859,
+    "Language": "English"
+  },
+  "B0FSKD8JP1": {
+    "Title": "Flights",
+    "Author": "Olga Tokarczuk",
+    "Publisher": "Riverhead Books",
+    "Number of Pages": 416,
+    "Original Publication Year": 2007,
+    "Language": "English"
+  },
+  "2370490748": {
+    "Title": "Les Furtifs",
+    "Author": "Alain Damasio",
+    "Publisher": "La Volte",
+    "Number of Pages": 687,
+    "Original Publication Year": 2019,
+    "Language": "French"
+  },
+  "192076920X": {
+    "Title": "Shantaram",
+    "Author": "Gregory David Roberts",
+    "Publisher": "Scribe",
+    "Number of Pages": 936,
+    "Original Publication Year": 2003,
+    "Language": "English"
+  },
+  "0141397756": {
+    "Title": "How Much Land Does a Man Need?",
+    "Author": "Leo Tolstoy",
+    "Publisher": "Penguin Classics",
+    "Number of Pages": 59,
+    "Original Publication Year": 1886,
+    "Language": "English"
+  },
+  "B0DT17PQSG": {
+    "Title": "O Americano Tranquilo",
+    "Author": "Graham Greene",
+    "Publisher": "Ed. Associados",
+    "Number of Pages": 204,
+    "Original Publication Year": 1955,
+    "Language": "Portuguese"
+  },
+  "009941693X": {
+    "Title": "The Prophet",
+    "Author": "Kahlil Gibran",
+    "Publisher": "Arrow Books",
+    "Number of Pages": 114,
+    "Original Publication Year": 1923,
+    "Language": "English"
+  },
+  "0307377334": {
+    "Title": "Incognito: The Secret Lives of the Brain",
+    "Author": "David Eagleman",
+    "Publisher": "Pantheon",
+    "Number of Pages": 290,
+    "Original Publication Year": 2011,
+    "Language": "English"
+  },
+  "2253140872": {
+    "Title": "L'Écume des jours",
+    "Author": "Boris Vian",
+    "Publisher": "Le Livre de Poche",
+    "Number of Pages": 320,
+    "Original Publication Year": 1947,
+    "Language": "French"
+  },
+  "281805138X": {
+    "Title": "Yoga",
+    "Author": "Emmanuel Carrère",
+    "Publisher": "POL",
+    "Number of Pages": 380,
+    "Original Publication Year": 2020,
+    "Language": "French"
+  },
+  "0575115378": {
+    "Title": "The Invisible Man",
+    "Author": "H.G. Wells",
+    "Publisher": "Gollancz",
+    "Number of Pages": 160,
+    "Original Publication Year": 1897,
+    "Language": "English"
+  },
+  "0857199013": {
+    "Title": "Investing for Growth: How to Make Money by Only Buying the Best Companies in the World",
+    "Author": "Terry Smith",
+    "Publisher": "Harriman House",
+    "Number of Pages": 320,
+    "Original Publication Year": 2020,
+    "Language": "English"
+  },
+  "0006479227": {
+    "Title": "The Illustrated Man",
+    "Author": "Ray Bradbury",
+    "Publisher": "HarperVoyager",
+    "Number of Pages": 294,
+    "Original Publication Year": 1951,
+    "Language": "English"
+  },
+  "0141834048": {
+    "Title": "Little Birds",
+    "Author": "Anaïs Nin",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 144,
+    "Original Publication Year": 1979,
+    "Language": "English"
+  },
+  "1473217970": {
+    "Title": "The Time Machine",
+    "Author": "H.G. Wells",
+    "Publisher": "Gollancz",
+    "Number of Pages": 127,
+    "Original Publication Year": 1895,
+    "Language": "English"
+  },
+  "0008284687": {
+    "Title": "The White Album",
+    "Author": "Joan Didion",
+    "Publisher": "4th Estate",
+    "Number of Pages": 223,
+    "Original Publication Year": 1979,
+    "Language": "English"
+  },
+  "9789721014541": {
+    "Title": "Os Miseráveis II - Cosetta",
+    "Author": "Victor Hugo",
+    "Publisher": "Publicações Europa-América",
+    "Number of Pages": 280,
+    "Original Publication Year": 1862,
+    "Language": "Portuguese"
+  },
+  "9780099573883": {
+    "Title": "The Doors of Perception: And Heaven and Hell (Vintage classics)",
+    "Author": "Aldous Huxley",
+    "Publisher": "Vintage Classics",
+    "Number of Pages": 144,
+    "Original Publication Year": 1956,
+    "Language": "English"
+  },
+  "0241339545": {
+    "Title": "The Veiled Woman",
+    "Author": "Anaïs Nin",
+    "Publisher": "Penguin Classics",
+    "Number of Pages": 56,
+    "Original Publication Year": 2018,
+    "Language": "English"
+  },
+  "0743200403": {
+    "Title": "One Up On Wall Street: How to Use What You Already Know to Make Money in the Market",
+    "Author": "Peter Lynch",
+    "Publisher": "Simon & Schuster",
+    "Number of Pages": 304,
+    "Original Publication Year": 1988,
+    "Language": "English"
+  },
+  "9726081270": {
+    "Title": "Justine ou os Infortúnios da Virtude",
+    "Author": "Marquis de Sade",
+    "Publisher": "Antígona",
+    "Number of Pages": 336,
+    "Original Publication Year": 1787,
+    "Language": "Portuguese"
+  },
+  "1781258600": {
+    "Title": "Richer, Wiser, Happier: How the World’s Greatest Investors Win in Markets and Life",
+    "Author": "William Green",
+    "Publisher": "Profile Books",
+    "Number of Pages": 304,
+    "Original Publication Year": 2021,
+    "Language": "English"
+  },
+  "144729758X": {
+    "Title": "Dark Matter",
+    "Author": "Blake Crouch",
+    "Publisher": "Pan Macmillan UK",
+    "Number of Pages": 401,
+    "Original Publication Year": 2016,
+    "Language": "English"
+  },
+  "9781857989519": {
+    "Title": "Siddhartha",
+    "Author": "Hermann Hesse",
+    "Publisher": "Editorial Notícias",
+    "Number of Pages": 155,
+    "Original Publication Year": 1922,
+    "Language": "Portuguese"
+  },
+  "2707440736": {
+    "Title": "Les deux amours de Sarah",
+    "Author": "Isabel Stewart",
+    "Publisher": "Les Editions Mondiales",
+    "Number of Pages": 222,
+    "Original Publication Year": 1976,
+    "Language": "French"
+  },
+  "0099492695": {
+    "Title": "The Sailor Who Fell From Grace With The Sea (Vintage East)",
+    "Author": "Yukio Mishima",
+    "Publisher": "Vintage",
+    "Number of Pages": 181,
+    "Original Publication Year": 1963,
+    "Language": "English"
+  },
+  "9780451163967": {
+    "Title": "One Flew Over the Cuckoo's Nest",
+    "Author": "Ken Kesey",
+    "Publisher": "Signet",
+    "Number of Pages": 272,
+    "Original Publication Year": 1962,
+    "Language": "English"
+  },
+  "2702416373": {
+    "Title": "La Femme au Masque",
+    "Author": "Erle Stanley Gardner",
+    "Publisher": "Éditions du Masque",
+    "Number of Pages": 190,
+    "Original Publication Year": 1940,
+    "Language": "French"
+  },
+  "1849015880": {
+    "Title": "Rosemary's Baby (Rosemary's Baby, #1)",
+    "Author": "Ira Levin",
+    "Publisher": "Corsair",
+    "Number of Pages": 229,
+    "Original Publication Year": 1967,
+    "Language": "English"
+  },
+  "0749390549": {
+    "Title": "Goodbye to Berlin",
+    "Author": "Christopher Isherwood",
+    "Publisher": "Vintage",
+    "Number of Pages": 272,
+    "Original Publication Year": 1934,
+    "Language": "English"
+  },
+  "0241951607": {
+    "Title": "Cat's Cradle",
+    "Author": "Kurt Vonnegut Jr.",
+    "Publisher": "Penguin",
+    "Number of Pages": 206,
+    "Original Publication Year": 1963,
+    "Language": "English"
+  },
+  "B0DN3QKQGK": {
+    "Title": "Thérèse Desqueyroux",
+    "Author": "François Mauriac",
+    "Publisher": "Livre de poche",
+    "Number of Pages": 190,
+    "Original Publication Year": 1927,
+    "Language": "French"
+  },
+  "1860469450": {
+    "Title": "Death and the Penguin",
+    "Author": "Andrey Kurkov",
+    "Publisher": "Vintage",
+    "Number of Pages": 228,
+    "Original Publication Year": 1996,
+    "Language": "English"
+  },
+  "1473672090": {
+    "Title": "Gwendy’s Button Box",
+    "Author": "Stephen  King",
+    "Publisher": "Hodder & Stoughton",
+    "Number of Pages": 171,
+    "Original Publication Year": 2017,
+    "Language": "English"
+  },
+  "9721014575": {
+    "Title": "Os Miseráveis V - João Valjean Valjean, João",
+    "Author": "Victor Hugo",
+    "Publisher": "Europa-América",
+    "Number of Pages": 280,
+    "Original Publication Year": 1862,
+    "Language": "Portuguese"
+  },
+  "9722519883": {
+    "Title": "A Arte da Guerra",
+    "Author": "Sun Tzu",
+    "Publisher": "Bertrand",
+    "Number of Pages": 101,
+    "Original Publication Year": -450,
+    "Language": "Portuguese"
+  },
+  "9896607605": {
+    "Title": "A Primeira Viagem em Redor do Mundo",
+    "Author": "Antonio Pigafetta",
+    "Publisher": "Oficina do Livro",
+    "Number of Pages": 152,
+    "Original Publication Year": 1524,
+    "Language": "Portuguese"
+  },
+  "1473205786": {
+    "Title": "The Word for World Is Forest (Hainish Cycle, #5)",
+    "Author": "Ursula K. Le Guin",
+    "Publisher": "Gollancz",
+    "Number of Pages": 128,
+    "Original Publication Year": 1972,
+    "Language": "English"
+  },
+  "B0FSKL8VM2": {
+    "Title": "The Call of the Wild",
+    "Author": "Jack London",
+    "Publisher": "Puffin Classics",
+    "Number of Pages": 160,
+    "Original Publication Year": 1903,
+    "Language": "English"
+  },
+  "000827570X": {
+    "Title": "Dear Ijeawele: A Feminist Manifesto in Fifteen Suggestions",
+    "Author": "Chimamanda Ngozi Adichie",
+    "Publisher": "4th Estate",
+    "Number of Pages": 66,
+    "Original Publication Year": 2017,
+    "Language": "English"
+  },
+  "1788164032": {
+    "Title": "She Comes First: The Thinking Man's Guide to Pleasuring a Woman",
+    "Author": "Ian Kerner",
+    "Publisher": "Souvenir Press",
+    "Number of Pages": 240,
+    "Original Publication Year": 2004,
+    "Language": "English"
+  },
+  "0141042702": {
+    "Title": "Down and Out in Paris and London",
+    "Author": "George Orwell",
+    "Publisher": "Penguin",
+    "Number of Pages": 216,
+    "Original Publication Year": 1933,
+    "Language": "English"
+  },
+  "2260017088": {
+    "Title": "Le Magasin des suicides",
+    "Author": "Jean Teulé",
+    "Publisher": "Julliard",
+    "Number of Pages": 157,
+    "Original Publication Year": 2007,
+    "Language": "French"
+  },
+  "B0DMY5G6GH": {
+    "Title": "O comportamento sexual das mulheres",
+    "Author": "Marcel Rouet",
+    "Publisher": "Circulo de Leitores",
+    "Number of Pages": 284,
+    "Original Publication Year": 1977,
+    "Language": "Portuguese"
+  },
+  "B0FSKN8L85": {
+    "Title": "Mother Night",
+    "Author": "Kurt Vonnegut Jr.",
+    "Publisher": "Vintage",
+    "Number of Pages": 176,
+    "Original Publication Year": 1962,
+    "Language": "English"
+  },
+  "9780099541288": {
+    "Title": "A Single Man",
+    "Author": "Christopher Isherwood",
+    "Publisher": "Vintage Classics",
+    "Number of Pages": 152,
+    "Original Publication Year": 1964,
+    "Language": "English"
+  },
+  "0099529947": {
+    "Title": "The Heart of a Dog",
+    "Author": "Mikhail Bulgakov",
+    "Publisher": "Vintage Classic",
+    "Number of Pages": 128,
+    "Original Publication Year": 1925,
+    "Language": "English"
+  },
+  "0141036613": {
+    "Title": "Books v. Cigarettes",
+    "Author": "George Orwell",
+    "Publisher": "Penguin",
+    "Number of Pages": 126,
+    "Original Publication Year": 1946,
+    "Language": "English"
+  },
+  "0141033010": {
+    "Title": "The Midwich Cuckoos",
+    "Author": "John Wyndham",
+    "Publisher": "Penguin Books",
+    "Number of Pages": 224,
+    "Original Publication Year": 1957,
+    "Language": "English"
+  },
+  "B0DLT8GG8D": {
+    "Title": "Memória das Minhas Putas Tristes",
+    "Author": "Gabriel García Márquez",
+    "Publisher": "Leya",
+    "Number of Pages": 96,
+    "Original Publication Year": 2004,
+    "Language": "Portuguese"
+  },
+  "9780099470458": {
+    "Title": "Mrs Dalloway",
+    "Author": "Virginia Woolf",
+    "Publisher": "Vintage Classics",
+    "Number of Pages": 198,
+    "Original Publication Year": 1925,
+    "Language": "English"
+  },
+  "0141032995": {
+    "Title": "The Kraken Wakes",
+    "Author": "John Wyndham",
+    "Publisher": "Penguin Books Ltd",
+    "Number of Pages": 240,
+    "Original Publication Year": 1953,
+    "Language": "English"
+  },
+  "9789721014558": {
+    "Title": "Os Miseráveis III - Mário",
+    "Author": "Victor Hugo",
+    "Publisher": "Publicações Europa-América",
+    "Number of Pages": 260,
+    "Original Publication Year": 1862,
+    "Language": "Portuguese"
+  },
+  "9789721014565": {
+    "Title": "Os Miseráveis IV - O Idílio da Rua Plumet e a Epopeia da Rua de S. Dinis",
+    "Author": "Victor Hugo",
+    "Publisher": "Publicações Europa-América",
+    "Number of Pages": 368,
+    "Original Publication Year": 1862,
+    "Language": "Portuguese"
+  },
+  "9726625688": {
+    "Title": "O Último Teorema de Fermat",
+    "Author": "Amir D. Aczel",
+    "Publisher": "Gradiva",
+    "Number of Pages": 128,
+    "Original Publication Year": 1996,
+    "Language": "Portuguese"
+  },
+  "1784874876": {
+    "Title": "The Handmaid's Tale",
+    "Author": "Margaret Atwood",
+    "Publisher": "Vintage Books",
+    "Number of Pages": 320,
+    "Original Publication Year": 1985,
+    "Language": "English"
+  },
+  "9897540830": {
+    "Title": "O Deserto dos Tártaros",
+    "Author": "Dino Buzzati",
+    "Publisher": "Marcador",
+    "Number of Pages": 256,
+    "Original Publication Year": 1940,
+    "Language": "Portuguese"
+  },
+  "B0DVH1BKQC": {
+    "Title": "The Da Vinci Code (Robert Langdon, #2)",
+    "Author": "Dan Brown",
+    "Publisher": "Anchor",
+    "Number of Pages": 489,
+    "Original Publication Year": 2003,
+    "Language": "English"
+  },
+  "9896168261": {
+    "Title": "Hereges! Os assombrosos (e perigosos) primórdios da Filosofia moderna",
+    "Author": "Steven Nadler",
+    "Publisher": "Gradiva",
+    "Number of Pages": 184,
+    "Original Publication Year": 2017,
+    "Language": "Portuguese"
+  },
+  "B0DM1ZR6X7": {
+    "Title": "A Minha Concepção do Mundo",
+    "Author": "Bertrand Russell",
+    "Publisher": "Brasília Editora",
+    "Number of Pages": 179,
+    "Original Publication Year": 1960,
+    "Language": "Portuguese"
+  },
+  "2070360024": {
+    "Title": "L'Étranger",
+    "Author": "Albert Camus",
+    "Publisher": "Gallimard",
+    "Number of Pages": 184,
+    "Original Publication Year": 1942,
+    "Language": "French"
+  },
+  "1544777752": {
+    "Title": "Notre Dame de Paris",
+    "Author": "Victor Hugo",
+    "Publisher": "Createspace Independent Publishing Platform",
+    "Number of Pages": 392,
+    "Original Publication Year": 1831,
+    "Language": "French"
+  },
+  "972564963X": {
+    "Title": "Mau-Mau",
+    "Author": "Filipe Nunes Vicente",
+    "Publisher": "Quetzal Editores",
+    "Number of Pages": 96,
+    "Original Publication Year": 2011,
+    "Language": "Portuguese"
+  },
+  "8525422851": {
+    "Title": "O anticristo (Nietzsche de Bolso) (Portuguese Edition)",
+    "Author": "Friedrich Nietzsche",
+    "Publisher": "L&PM Editores",
+    "Number of Pages": 145,
+    "Original Publication Year": 1888,
+    "Language": "Portuguese"
+  },
+  "0679433139": {
+    "Title": "The Divine Comedy: Inferno - Purgatorio - Paradiso",
+    "Author": "Dante Alighieri",
+    "Publisher": "Everyman's Library",
+    "Number of Pages": 798,
+    "Original Publication Year": 1304,
+    "Language": "English"
+  },
+  "9781784870140": {
+    "Title": "Brave New World",
+    "Author": "Aldous Huxley",
+    "Publisher": "Vintage",
+    "Number of Pages": 229,
+    "Original Publication Year": 1932,
+    "Language": "English"
+  },
+  "9723815168": {
+    "Title": "Os Filhos da Droga",
+    "Author": "Christiane V. Felscherinow",
+    "Publisher": "Livros do Brasil",
+    "Number of Pages": 340,
+    "Original Publication Year": 1978,
+    "Language": "Portuguese"
+  },
+  "0375831002": {
+    "Title": "The Book Thief",
+    "Author": "Markus Zusak",
+    "Publisher": "Alfred A. Knopf",
+    "Number of Pages": 592,
+    "Original Publication Year": 2005,
+    "Language": "English"
+  },
+  "0553380168": {
+    "Title": "A Brief History of Time",
+    "Author": "Stephen W. Hawking",
+    "Publisher": "Bantam Books",
+    "Number of Pages": 226,
+    "Original Publication Year": 1988,
+    "Language": "English"
+  },
+  "B0FSKZ8W1T": {
+    "Title": "Waiting for Godot",
+    "Author": "Samuel Beckett",
+    "Publisher": "Grove",
+    "Number of Pages": 109,
+    "Original Publication Year": 1952,
+    "Language": "English"
+  },
+  "9781492360308": {
+    "Title": "The Trial",
+    "Author": "Franz Kafka",
+    "Publisher": "Vintage",
+    "Number of Pages": 255,
+    "Original Publication Year": 1925,
+    "Language": "English"
+  },
+  "8556520294": {
+    "Title": "Ouça a Canção do Vento & Pinball, 1973",
+    "Author": "Haruki Murakami",
+    "Publisher": "Alfaguara",
+    "Number of Pages": 264,
+    "Original Publication Year": 1980,
+    "Language": "English"
+  },
+  "B0DLT67FB6": {
+    "Title": "A Metamorfose",
+    "Author": "Franz Kafka",
+    "Publisher": "Companhia das Letras",
+    "Number of Pages": 96,
+    "Original Publication Year": 1915,
+    "Language": "Portuguese"
+  },
+  "9722120174": {
+    "Title": "A Viagem do Elefante",
+    "Author": "José Saramago",
+    "Publisher": "Editorial Caminho",
+    "Number of Pages": 260,
+    "Original Publication Year": 2008,
+    "Language": "Portuguese"
+  },
+  "044669651X": {
+    "Title": "True Believer (Jeremy Marsh & Lexie Darnell, #1)",
+    "Author": "Nicholas Sparks",
+    "Publisher": "Grand Central Publishing",
+    "Number of Pages": 465,
+    "Original Publication Year": 2003,
+    "Language": "English"
+  },
+  "9722341146": {
+    "Title": "Voo Final",
+    "Author": "Ken Follett",
+    "Publisher": "Editorial Presença",
+    "Number of Pages": 368,
+    "Original Publication Year": 2002,
+    "Language": "Portuguese"
+  },
+  "0156029634": {
+    "Title": "The Only Investment Guide You'll Ever Need",
+    "Author": "Andrew Tobias",
+    "Publisher": "Mariner Books",
+    "Number of Pages": 287,
+    "Original Publication Year": 1978,
+    "Language": "English"
+  },
+  "1400030382": {
+    "Title": "The Piano Tuner",
+    "Author": "Daniel Mason",
+    "Publisher": "Vintage",
+    "Number of Pages": 312,
+    "Original Publication Year": 2002,
+    "Language": "English"
+  },
+  "1908643404": {
+    "Title": "The Guillotine Choice",
+    "Author": "Michael J. Malone",
+    "Publisher": "Saraband Publishing",
+    "Number of Pages": 240,
+    "Original Publication Year": 2014,
+    "Language": "English"
+  },
+  "1596914521": {
+    "Title": "Logicomix: An Epic Search for Truth",
+    "Author": "Apostolos Doxiadis",
+    "Publisher": "Bloomsbury (NYC)",
+    "Number of Pages": 347,
+    "Original Publication Year": 2009,
+    "Language": "English"
+  },
+  "0099910101": {
+    "Title": "A Farewell to Arms",
+    "Author": "Ernest Hemingway",
+    "Publisher": "Arrow Books",
+    "Number of Pages": 304,
+    "Original Publication Year": 1929,
+    "Language": "English"
+  },
+  "9895547498": {
+    "Title": "O Mandarim",
+    "Author": "Eça de Queirós",
+    "Publisher": "QuidNovi",
+    "Number of Pages": 96,
+    "Original Publication Year": 1880,
+    "Language": "Portuguese"
+  },
+  "9722036548": {
+    "Title": "O Deus das Moscas",
+    "Author": "William Golding",
+    "Publisher": "Publicações Dom Quixote",
+    "Number of Pages": 258,
+    "Original Publication Year": 1954,
+    "Language": "Portuguese"
+  },
+  "0385514654": {
+    "Title": "Too Far From Home: A Story of Life and Death in Space",
+    "Author": "Chris Jones",
+    "Publisher": "Doubleday",
+    "Number of Pages": 288,
+    "Original Publication Year": 2007,
+    "Language": "English"
+  },
+  "B0DLT7LP8F": {
+    "Title": "Memorial do Convento",
+    "Author": "José Saramago",
+    "Publisher": "Editorial Caminho",
+    "Number of Pages": 376,
+    "Original Publication Year": 1982,
+    "Language": "Portuguese"
+  },
+  "0770430074": {
+    "Title": "Life of Pi",
+    "Author": "Yann Martel",
+    "Publisher": "Seal Books",
+    "Number of Pages": 460,
+    "Original Publication Year": 2001,
+    "Language": "English"
+  },
+  "0679735771": {
+    "Title": "American Psycho",
+    "Author": "Bret Easton Ellis",
+    "Publisher": "Vintage Contemporaries",
+    "Number of Pages": 399,
+    "Original Publication Year": 1991,
+    "Language": "English"
   }
 }
