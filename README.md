@@ -52,6 +52,8 @@ def run_server(self) -> None:
   
       try:
         self.handle_request(client_connection)
+      except OSError:
+        logger.exception(f"Connection error with client {client_address}")
       finally:
         client_connection.close()
   finally:
