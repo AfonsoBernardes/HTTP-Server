@@ -1,6 +1,7 @@
+import json
 import logging
 import re
-from typing import Optional, Any, List
+from typing import Optional, Any, List, Callable
 
 import pytest
 from asserts import assert_equal, assert_in, assert_is_none, assert_not_in
@@ -911,13 +912,20 @@ class TestServerRouting:
         assert_is_none(result)
 
 class TestServerResponse:
+    @pytest.mark.parametrize(
+        "handler, error_name",
+        [
+            (lambda: {}["missing"], "KeyError"),
+            (lambda: {"title": "Dune"}, "AttributeError"),  # endpoint returns a dict
+            (lambda: None, "AttributeError"),  # endpoint returns None
+            (lambda: open("/nonexistent/books.json"), "FileNotFoundError"),
+            (lambda: json.loads("{not json"), "JSONDecodeError"),  # malformed data
+        ],
+    )
     @pytest.mark.asyncio
-    async def test_should_answer_500_when_handler_fails(self, caplog):
-        def broken_handler():
-            raise KeyError("missing")
-
+    async def test_should_answer_500_when_handler_fails(self, caplog, handler: Callable, error_name: str):
         router = HTTPRouter()
-        router.include_route("/", HTTPRequestMethod.GET, broken_handler)
+        router.include_route("/", HTTPRequestMethod.GET, handler)
 
         http_server = HTTPServer()
         http_server.include_router(router=router)
@@ -928,5 +936,5 @@ class TestServerResponse:
 
         assert_equal(response.status_code, InternalServerError.status_code)
         assert_in(InternalServerError().base_message, response.body)
-        assert_in("KeyError", caplog.text)
-        assert_not_in("missing", response.body)
+        assert_in(error_name, caplog.text)
+        assert_not_in(error_name, response.body)
