@@ -66,7 +66,7 @@ The accept loop closes each *client* connection after it's handled, but the *lis
 
 The server is simple and has obvious limitations, but these are conscious decisions which allowed me to focus on HTTP and still uncover how it connects to the transport layer.
 
-  - Single connection: the loop is single-threaded, so the server can't call accept() again until the current connection is fully handled and closed, meaning other clients have to wait. This keeps the code simple without sacrificing robustness in the transport layer.
+  - Single connection: the loop is single-threaded, so the server can't call `accept()` again until the current connection is fully handled and closed, meaning other clients have to wait. This keeps the code simple without sacrificing robustness in the transport layer.
 
   - No backlog: since I'm focusing on a single connection at a time, the system's pending-connection queue is kept minimal.
 
