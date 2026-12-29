@@ -13,7 +13,7 @@ class TCPServer(ABC):
         self.server_socket = socket(family=AF_INET, type=SOCK_STREAM)
 
         # SOL_SOCKET -> there are socket-level options, IP-level options, TCP-level options, SOL_SOCKET makes option affect the socket object itself as a whole.
-        # REUSEADDR -> socket-level option which allows the server to reuse (i.e., accept connections) the same ip and port, while it's in close-wait or time-wait state.
+        # REUSEADDR -> socket-level option which allows the server to bind to the same ip and port while a previous connection on it is still in the TIME_WAIT state.
         self.server_socket.setsockopt(SOL_SOCKET, SO_REUSEADDR, 1)
 
         self.host = os.getenv("HOST", "0.0.0.0")
@@ -37,6 +37,10 @@ class TCPServer(ABC):
 
                 try:
                     self.handle_request(client_connection)
+                except OSError:
+                    # socket errors (subclasses of OSError: ConnectionResetError, BrokenPipeError) mean this client's connection broke, e.g. it disconnected before the response was sent.
+                    # only this client is affected: log it, close its socket in `finally`, and accept the next one.
+                    logger.exception(f"Connection error with client {client_address}")
                 finally:
                     logger.info(f"Closing client {client_address} connection")
                     client_connection.close()

@@ -1,9 +1,10 @@
+import json
 import logging
 import re
-from typing import Optional, Any, List
+from typing import Optional, Any, List, Callable
 
 import pytest
-from asserts import assert_equal, assert_in, assert_is_none
+from asserts import assert_equal, assert_in, assert_is_none, assert_not_in
 
 from conftest import FakeSocket
 from request.exceptions import (
@@ -35,7 +36,7 @@ from response.schema import HTTPResponseStatusCode
 from router.exceptions import DuplicateRouterPrefix, DuplicateRouter
 from router.http_router import HTTPRouter
 from server.config import ServerLimits
-from server.exceptions import InvalidDecoding, InvalidRequest
+from server.exceptions import InvalidDecoding, InvalidRequest, InternalServerError
 from server.http_server import HTTPServer
 
 
@@ -909,3 +910,31 @@ class TestServerRouting:
 
         result = http_server.resolve_route(url=bad_url, method=HTTPRequestMethod.GET)
         assert_is_none(result)
+
+class TestServerResponse:
+    @pytest.mark.parametrize(
+        "handler, error_name",
+        [
+            (lambda: {}["missing"], "KeyError"),
+            (lambda: {"title": "Dune"}, "AttributeError"),  # endpoint returns a dict
+            (lambda: None, "AttributeError"),  # endpoint returns None
+            (lambda: open("/nonexistent/books.json"), "FileNotFoundError"),
+            (lambda: json.loads("{not json"), "JSONDecodeError"),  # malformed data
+        ],
+    )
+    @pytest.mark.asyncio
+    async def test_should_answer_500_when_handler_fails(self, caplog, handler: Callable, error_name: str):
+        router = HTTPRouter()
+        router.include_route("/", HTTPRequestMethod.GET, handler)
+
+        http_server = HTTPServer()
+        http_server.include_router(router=router)
+
+        fake_connection = FakeSocket([b"GET / HTTP/1.1\r\nHost: x\r\n\r\n"])
+        with caplog.at_level(logging.ERROR):
+            response = http_server.handle_request(fake_connection)
+
+        assert_equal(response.status_code, InternalServerError.status_code)
+        assert_in(InternalServerError().base_message, response.body)
+        assert_in(error_name, caplog.text)
+        assert_not_in(error_name, response.body)

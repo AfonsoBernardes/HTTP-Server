@@ -16,6 +16,7 @@ from router.exceptions import (
 from router.http_router import HTTPRouter
 from server.config import DEFAULT_LIMITS, ServerLimits
 from server.exceptions import (
+    InternalServerError,
     InvalidDecoding,
     InvalidRequest,
 )
@@ -108,6 +109,12 @@ class HTTPServer(TCPServer):
             logger.error(http_exception.message)
             http_response.set_status_code(http_exception.status_code)
             http_response.set_body({"error": http_exception.message}, content_type=ContentType.JSON)
+
+        except Exception:
+            internal_error = InternalServerError()
+            logger.exception(internal_error.message)
+            http_response.set_status_code(internal_error.status_code)
+            http_response.set_body({"error": internal_error.message}, content_type=ContentType.JSON)
 
         finally:
             http_response.send_headers()
